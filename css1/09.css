@@ -1,0 +1,7 @@
+table, th, td { border: 1px solid black; }
+table { border-collapse: collapse; width: 100%; }
+tr { height: 50px; }
+th { background: navy; color: white; }
+td { vertical-align: bottom; text-align: center; }
+tbody tr:nth-child(even) { background-color: #ddd; }
+tbody tr:hover { background-color: lightblue; }

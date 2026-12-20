@@ -1,0 +1,10 @@
+body {
+  min-height: 160vh;
+  background-color: lightblue;
+  background-image: url("molinos.jpg");
+  background-position: right top;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+#caja { height: 200px; max-width: 350px; padding: 1em; background-color: rgba(255,255,255,.82); }

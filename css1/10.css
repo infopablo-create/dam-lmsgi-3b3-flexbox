@@ -1,0 +1,8 @@
+#caja {
+  width: 400px;
+  max-width: 55%;
+  background-color: lightblue;
+  margin: auto;
+  padding: 30px 50px 60px 40px;
+}
+#caja2 { background-color: lightgreen; padding: 15px; }

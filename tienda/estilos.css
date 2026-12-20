@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Pacifico&display=swap');
+
+body {
+  margin: 0;
+  color: #242f38;
+  background: AntiqueWhite url("molinos.jpg") center center / cover no-repeat fixed;
+}
+main {
+  width: min(580px, 84%);
+  padding: 2rem 5% 3rem;
+  background: rgba(255,253,246,.94);
+  min-height: 100vh;
+}
+h1 { font: 50px Pacifico, cursive; color: #D2691E; text-align: center; margin: 0; }
+h2 { font: bold 30px Caveat, cursive; color: #00008B; text-align: center; margin: 0; }
+h3 { font: bold 25px Arial, sans-serif; color: #008B8B; margin: 1em 0 .35em; }
+p, li { font-family: Arial, sans-serif; line-height: 1.55; }
+ol, ul { padding-left: 1.4em; margin: 0; }
+a:link { color: #143e65; }
+a:visited { color: gray; }
+a:hover { font-weight: bold; color: red; }
+a:active { color: green; }
+table, th, td { border: 1px solid brown; border-collapse: collapse; }
+table { width: 33%; margin: auto; background-color: AntiqueWhite; }
+th, td { padding: .55em; white-space: nowrap; }
+body.datos { background: AntiqueWhite; margin: 2rem auto; width: min(90%,620px); }
+.datos h1 { font: bold 25px Arial, sans-serif; color: brown; text-align: left; }
+label, legend { font: 18px Arial, sans-serif; }
+fieldset { margin: 1.4em 0; border: 1px solid brown; }
+input, textarea, select { font: inherit; max-width: 100%; box-sizing: border-box; padding: .35em; }
+textarea { display: block; width: 100%; }
+button { padding: .65em 1.3em; font-size: 1rem; cursor: pointer; }
+@media (max-width: 650px) {
+  main { margin-top: 32vh; width: 90%; }
+  th, td { white-space: normal; }
+  table { min-width: 95%; }
+}

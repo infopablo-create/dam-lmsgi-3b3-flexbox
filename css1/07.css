@@ -1,0 +1,11 @@
+#caja {
+  width: 400px;
+  max-width: 90%;
+  height: 300px;
+  border: 10px solid chartreuse;
+  border-radius: 20px;
+  border-top-style: dotted;
+  border-left-color: red;
+  border-bottom-width: 5px;
+  border-right: 5px dashed;
+}

@@ -1,0 +1,4 @@
+h1 { font-size: 2em; text-align: center; color: #234879;
+  text-shadow: 3px 2px lightblue; text-transform: uppercase; }
+p { text-align: justify; text-indent: 50px; letter-spacing: 3px; line-height: 1.8; }
+#caja { text-decoration: underline; text-transform: capitalize; color: rgb(145,60,30); }

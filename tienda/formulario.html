@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formulario de Información · Aspas al Viento</title>
+  <link rel="stylesheet" href="estilos.css">
+
+</head>
+<body class="datos">
+<p><a href="index.html">← Aspas al Viento</a></p>
+<h1>Formulario de Información</h1>
+<form action="formulario.php" method="post" enctype="multipart/form-data" autocomplete="off">
+  <fieldset>
+    <legend>Sus datos</legend>
+    <p><label for="nombreyapellidos">Nombre y apellidos</label>
+      <input id="nombreyapellidos" name="nombreyapellidos" maxlength="50" size="35"></p>
+    <p><label for="clave">Contraseña</label>
+      <input type="password" id="clave" name="contrasena" maxlength="8" autocomplete="new-password"></p>
+    <p><label for="usuario">Usuario</label>
+      <input id="usuario" name="usuario" value="anónimo" disabled></p>
+    <fieldset>
+      <legend>Nivel</legend>
+      <p><input type="radio" name="nivel" id="nivel0" value="Profesional"> <label for="nivel0">Profesional</label></p>
+      <p><input type="radio" name="nivel" id="nivel1" value="Avanzado" checked> <label for="nivel1">Avanzado</label></p>
+      <p><input type="radio" name="nivel" id="nivel2" value="Principiante"> <label for="nivel2">Principiante</label></p>
+    </fieldset>
+  </fieldset>
+  <p><label for="pais">Nacionalidad</label>
+    <select id="pais" name="nacionalidad"><option>España</option><option>Portugal</option><option>Francia</option><option>Otra</option></select></p>
+  <p><label for="descripcion">Descripción</label>
+    <textarea id="descripcion" name="descripcion" rows="4"></textarea></p>
+  <p><input type="checkbox" id="ofertas" name="ofertas" checked>
+    <label for="ofertas">Deseo recibir información sobre novedades y ofertas</label></p>
+  <p><input type="checkbox" id="acepto" name="acepto">
+    <label for="acepto">Declaro haber leído y aceptar las condiciones generales del programa y la normativa sobre protección de datos</label></p>
+  <p><label for="foto">Adjuntar foto</label> <input type="file" id="foto" name="foto" accept="image/*"></p>
+  <button type="submit">Enviar</button> <button type="reset">Borrar datos</button>
+</form>
+</body>
+</html>
