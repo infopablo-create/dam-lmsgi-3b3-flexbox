@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atributos de formularios</title>
+  
+</head>
+<body>
+  <h1>Atributos de formularios</h1>
+  <form action="index.html" method="post" onsubmit="event.preventDefault(); this.querySelector('output').textContent='Formulario válido. No se han enviado datos.'">
+    <fieldset>
+      <legend>Datos del curso</legend>
+      <p><label>Centro <input name="centro" value="IES Juan Bosco" readonly></label></p>
+      <p><label>Población <input type="text" name="pob" value="Alcázar de San Juan" disabled></label></p>
+      <p><label>Nombre <input name="nombre" required minlength="2" maxlength="30" size="24" placeholder="Escriba su nombre completo" autofocus></label></p>
+      <p><label>Contraseña de ejemplo <input type="password" autocomplete="new-password" maxlength="6" placeholder="Máximo 6 caracteres"></label></p>
+      <p><label>Correo <input name="correo" type="email" placeholder="nombre@example.org" required></label></p>
+      <p><label>Código postal <input name="cp" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" title="Cinco cifras" required></label></p>
+      <p><label>Plazas <input name="plazas" type="number" min="1" max="5" step="1" value="1" required></label></p>
+      <p><label>Documentos <input type="file" name="documentos" accept=".pdf" multiple></label></p>
+      <p><label><input type="checkbox" checked name="aviso">Recibir un recordatorio</label></p>
+    </fieldset>
+    <p><input type="submit" value="Enviar"> <input type="reset" value="Reiniciar formulario"></p>
+    <output aria-live="polite"></output>
+  </form>
+  <p><a href="../index.html">Volver al índice de HTML</a></p>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formularios</title>
+  
+</head>
+<body>
+  <h1>Formularios</h1>
+  <form action="index.html" method="post" onsubmit="event.preventDefault(); this.querySelector('output').textContent='Formulario válido. No se han enviado datos.'">
+    <fieldset>
+      <legend>Datos personales</legend>
+      <p><label for="nombre">Nombre</label> <input type="text" name="nombre" id="nombre"></p>
+      <p><label for="apellidos">Apellidos</label> <input type="text" name="apellidos" id="apellidos"></p>
+      <p><label for="curso">Curso</label>
+        <select id="curso" name="curso"><option>1º DAM</option><option>2º DAM</option></select>
+      </p>
+      <label for="comentarios">Comentarios</label><br>
+      <textarea id="comentarios" name="comentarios" rows="5" cols="32"></textarea>
+    </fieldset>
+    <p><input type="submit" value="Enviar"> <input type="reset" value="Borrar"></p>
+    <output aria-live="polite"></output>
+  </form>
+  <p><a href="../index.html">Volver al índice de HTML</a></p>
+</body>
+</html>

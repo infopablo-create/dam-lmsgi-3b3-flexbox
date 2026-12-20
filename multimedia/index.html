@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Pablo Antonio López Coronado">
+  <meta name="description" content="Ejemplos de vídeo, audio y documentos incrustados en HTML5 del IES Juan Bosco.">
+  <meta name="keywords" content="HTML5, vídeo, audio, iframe, favicon, DAM">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:title" content="Multimedia en HTML5">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <title>Multimedia en HTML5</title>
+  <style>
+    body { font:16px/1.5 Arial,sans-serif; max-width:900px; margin:30px auto; padding:0 5%; color:#202d40; }
+    h2 { margin-top:32px; border-top:1px solid #bac5cf; padding-top:14px; }
+    video, iframe, audio { display:block; max-width:100%; border:0; }
+    video { background:#121820; }
+    audio { width:600px; }
+    a { color:#174d80; }
+    .paginas { display:flex; flex-wrap:wrap; gap:16px; }
+    .paginas iframe { flex:1 1 300px; min-width:0; border:1px solid #bac5cf; }
+  </style>
+</head>
+<body>
+  <a href="../html/index.html">← Índice de HTML</a>
+  <h1>Multimedia en HTML5</h1>
+  <h2>Vídeo local</h2>
+  <video controls width="600" height="400" preload="metadata">
+    <source src="video/Publicar20s.mp4" type="video/mp4">
+    <source src="video/Publicar20s.ogv" type="video/ogg">
+    <source src="video/Publicar20s.webm" type="video/webm">
+    <a href="video/Publicar20s.mp4">Descargar vídeo</a>
+  </video>
+  <p>Formatos disponibles · <a href="video/Publicar20s.mp4">MP4</a> · <a href="video/Publicar20s.ogv">OGV</a> · <a href="video/Publicar20s.webm">WebM</a></p>
+  <h2>Audio local</h2>
+  <audio controls preload="metadata">
+    <source src="audio/audio.mp3" type="audio/mpeg">
+    <source src="audio/audio.m4a" type="audio/mp4">
+    <source src="audio/audio.ogg" type="audio/ogg">
+    <a href="audio/audio.mp3">Descargar audio</a>
+  </audio>
+  <p>Formatos disponibles · <a href="audio/audio.mp3">MP3</a> · <a href="audio/audio.m4a">M4A</a> · <a href="audio/audio.ogg">OGG</a></p>
+  <h2>Páginas incrustadas</h2>
+  <div class="paginas">
+    <iframe src="../html/ENLACES-MARCADORES/index.html" title="El Periódico de Alcázar" height="320"></iframe>
+    <iframe src="../html/LISTAS/index.html" title="Ejemplos de listas" height="320"></iframe>
+  </div>
+  <h2>Vídeo de YouTube</h2>
+  <iframe width="600" height="338" title="Etiquetas multimedia en HTML" src="https://www.youtube-nocookie.com/embed/DJJs6iXOU8Y" loading="lazy" allowfullscreen></iframe>
+  <p><a href="https://youtu.be/DJJs6iXOU8Y">Ver el videotutorial en YouTube</a></p>
+  <h2>Mapa del IES Juan Bosco</h2>
+  <iframe title="Mapa del IES Juan Bosco" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3083.442383781076!2d-3.224483325184358!3d39.391496571622724!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd69af036cec6af9%3A0x3cb32e283081ecee!2sIES%20Juan%20Bosco!5e0!3m2!1ses!2ses!4v1761657186043!5m2!1ses!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  <p><a href="https://www.google.com/maps/search/?api=1&amp;query=IES+Juan+Bosco+Alcazar+de+San+Juan">Abrir en Google Maps</a></p>
+</body>
+</html>

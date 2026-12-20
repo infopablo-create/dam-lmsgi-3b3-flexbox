@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tipos de campos</title>
+  
+</head>
+<body>
+  <h1>Tipos de campos</h1>
+  <form action="index.html" method="post" onsubmit="event.preventDefault(); this.querySelector('output').textContent='Formulario válido. No se han enviado datos.'">
+    <fieldset>
+      <legend>Datos personales</legend>
+      <p><label for="nom">Nombre</label> <input type="text" name="nombre" id="nom"></p>
+      <p><label for="pob">Población</label> <input type="text" name="pob" id="pob"></p>
+      <p><label for="contrase">Contraseña de ejemplo</label> <input type="password" id="contrase" name="clave" autocomplete="new-password"></p>
+      <p>
+        <label>Hombre <input type="radio" name="genero" value="h" checked></label>
+        <label>Mujer <input type="radio" name="genero" value="m"></label>
+      </p>
+      <p><label>Fumador <input type="checkbox" name="fumador"></label></p>
+      <p><label for="provincia">Provincia</label>
+        <select name="provincia" id="provincia">
+          <option>Toledo</option><option>Ciudad Real</option><option>Albacete</option>
+          <option>Cuenca</option><option>Guadalajara</option><option>Alicante</option>
+        </select>
+      </p>
+      <p><label for="obs">Observaciones</label><br>
+        <textarea id="obs" name="comentarios" rows="4" cols="30" placeholder="Escribe algo..."></textarea>
+      </p>
+      <p><label>Color <input type="color" name="colorproducto"></label></p>
+      <p><label>Fecha de nacimiento <input type="date" name="fecha-nac"></label></p>
+      <p><label for="edad">Edad</label> <input type="number" name="edad" id="edad" min="0" max="100" value="0"></p>
+    </fieldset>
+    <p><input type="submit" value="Enviar"> <input type="reset" value="Reiniciar formulario"></p>
+    <output aria-live="polite"></output>
+  </form>
+  <p><a href="../index.html">Volver al índice de HTML</a></p>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tablas en HTML</title>
+  <style>
+    table { border-collapse:collapse; }
+    th, td { border:1px solid black; padding:15px; }
+  </style>
+</head>
+<body>
+  <h1>Tablas en HTML</h1>
+  <h2>Filas y columnas</h2>
+  <table>
+    <caption>Agenda del centro</caption>
+    <tr><th>Departamento</th><th>Extensión</th></tr>
+    <tr><td>Secretaría</td><td>101</td></tr>
+    <tr><td>Biblioteca</td><td>102</td></tr>
+  </table>
+  <h2>Colspan</h2>
+  <table>
+    <tr><th>Nombre</th><th colspan="2">Teléfonos</th></tr>
+    <tr><td>Bill Gates</td><td>555 778 54</td><td>555 778 55</td></tr>
+  </table>
+  <h2>Rowspan</h2>
+  <table>
+    <tr><th>Nombre</th><td>Bill Gates</td></tr>
+    <tr><th rowspan="2">Teléfonos</th><td>555 778 54</td></tr>
+    <tr><td>555 778 55</td></tr>
+  </table>
+  <h2>Estilos por columnas</h2>
+  <table>
+    <colgroup><col style="background:lightblue"><col span="2" style="background:lightyellow"></colgroup>
+    <tr><th>Hora</th><th>Lunes</th><th>Martes</th></tr>
+    <tr><th>9:00</th><td>Sistemas</td><td>Lenguaje de marcas</td></tr>
+    <tr><th>10:00</th><td colspan="2">Recreo</td></tr>
+  </table>
+  <p><a href="../index.html">Volver al índice de HTML</a></p>
+</body>
+</html>
