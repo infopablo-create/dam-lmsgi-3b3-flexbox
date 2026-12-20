@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Centrado en dos ejes | UT03</title>
+  
+  <style>
+    * { box-sizing:border-box; margin:0; }
+    body { font:16px/1.5 Arial,sans-serif; }
+    .volver { display:block; padding:14px; background:#142c39; color:white; text-align:center; }
+    header, section { display:flex; justify-content:center; align-items:center; text-align:center; min-height:280px; }
+    header { background:url("images/molinos.jpg") center/cover; }
+    header div, p { padding:24px; background:#ffffffe6; max-width:440px; }
+    #sec1 { background:antiquewhite; }
+    #sec2 { background:lightblue; }
+    img { width:150px; height:150px; object-fit:cover; border-radius:50%; }
+  </style>
+</head>
+<body>
+  <header>
+    <div><h1>Castilla-La Mancha</h1><a href="#sec1">La ruta</a> · <a href="#sec2">Los molinos</a></div>
+  </header>
+  <section id="sec1"><p>Desde el cerro Calderico de Consuegra se ven los molinos recortados sobre la llanura manchega.</p></section>
+  <section id="sec2"><img src="images/molinos.jpg" alt="Molino de viento de Consuegra"></section>
+  <a class="volver" href="index.html">← Volver al índice</a>
+</body>
+</html>

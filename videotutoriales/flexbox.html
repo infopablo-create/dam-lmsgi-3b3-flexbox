@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Distribución con Flexbox | UT03</title>
+  
+  <style>
+    * { box-sizing:border-box; margin:0; }
+    body { font:16px/1.5 Arial,sans-serif; }
+    .volver { display:block; padding:14px; background:#142c39; color:white; text-align:center; }
+    h1, input, section { margin:16px; }
+    section { display:flex; background:lightblue; min-height:420px; justify-content:space-around; align-items:center; align-content:space-around; overflow:auto; }
+    article { width:28%; padding:16px 3px; border:2px solid purple; background:#ef82ec; text-align:center; }
+    article:nth-child(2) { align-self:flex-start; }
+    article:nth-child(3) { padding-block:48px; }
+    #salto:checked ~ section { flex-wrap:wrap; }
+    #alinear:checked ~ section { justify-content:space-between; }
+  </style>
+</head>
+<body>
+  <h1>Distribución con Flexbox</h1>
+  <input id="salto" type="checkbox" checked><label for="salto"> Permitir varias filas</label>
+  <input id="alinear" type="checkbox"><label for="alinear"> Separar los extremos</label>
+  <section>
+    <article>Artículo 1</article>
+    <article>Artículo 2</article>
+    <article>Artículo 3</article>
+    <article>Artículo 4</article>
+    <article>Artículo 5</article>
+    <article>Artículo 6</article>
+  </section>
+  <a class="volver" href="index.html">← Volver al índice</a>
+</body>
+</html>

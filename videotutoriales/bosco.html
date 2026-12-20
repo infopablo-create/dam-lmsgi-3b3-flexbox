@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bosco Business · Página completa | UT03</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&amp;display=swap">
+  <style>
+    * { box-sizing:border-box; margin:0; }
+    body { font:16px/1.5 Arial,sans-serif; }
+    .volver { display:block; padding:14px; background:#142c39; color:white; text-align:center; }
+    body { font-family:Oswald,Arial,sans-serif; }
+    nav { display:flex; justify-content:space-around; background:midnightblue; padding:15px; }
+    nav a { font-family:Arial,sans-serif; color:white; padding:10px; text-decoration:none; }
+    nav a:hover { text-decoration:underline; }
+    @media (max-width:599px) { nav { flex-direction:column; text-align:center; } }
+    header { height:200px; background:linear-gradient(#ffffff55,#ffffff55),url("images/business.jpg") center/cover; display:flex; align-items:center; justify-content:center; }
+    .titular { text-align:center; text-shadow:0 1px 5px white; }
+    section { padding:20px; text-align:center; }
+    .titulo { color:purple; font-size:0.9em; }
+    img { width:176px; height:176px; border-radius:50%; object-fit:cover; }
+    footer { display:flex; justify-content:center; align-items:center; background:grey; height:100px; text-align:center; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#empresa">Quiénes somos</a>
+    <a href="#consultoria">Consultoría</a>
+    <a href="#web">Diseño web</a>
+    <a href="#ubicacion">Dónde estamos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <header id="empresa">
+    <div class="titular"><h1>Bosco Business</h1><h2>Tu puerta al futuro</h2></div>
+  </header>
+  <section id="consultoria">
+    <h2 class="titulo">Lo dicen nuestros clientes</h2>
+    <img src="images/chica.jpg" alt="Profesional con gafas en una oficina">
+    <h4>Bosco Business es la solución para mi empresa</h4>
+    <p id="web">Necesitábamos una web donde nuestros clientes pudieran consultar el catálogo y pedir presupuesto. El equipo de diseño nos ayudó a organizar los productos por categorías y a simplificar el formulario de contacto.</p>
+  </section>
+  <footer id="contacto"><p id="ubicacion">© 2020 Bosco Design, S. L. · Alcázar de San Juan</p></footer>
+  <a class="volver" href="index.html">← Volver al índice</a>
+</body>
+</html>

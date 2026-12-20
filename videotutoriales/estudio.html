@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ágora · El estudio | UT03</title>
+  
+  <style>
+    * { box-sizing:border-box; margin:0; }
+    body { font:16px/1.5 Arial,sans-serif; }
+    .volver { display:block; padding:14px; background:#142c39; color:white; text-align:center; }
+    nav, header, .columnas { display:flex; justify-content:space-around; }
+    nav { background:brown; padding:10px; flex-wrap:wrap; }
+    nav a { color:white; padding:4px 10px; text-decoration:none; }
+    nav a:hover, nav a:focus-visible { color:yellow; }
+    header { background:url("images/planos.jpg") center/cover; height:310px; align-items:center; text-align:center; }
+    header h1, header h2 { text-shadow:3px 3px 3px black; }
+    h1 { color:yellow; font-size:48px; }
+    header h2 { color:white; }
+    section { padding:24px; }
+    .titulo { color:brown; text-align:center; margin-bottom:18px; }
+    .columnas { gap:5%; max-width:1100px; margin:auto; }
+    .columnas > * { flex:1; min-width:0; }
+    article p { margin-top:12px; }
+    img { width:100%; display:block; }
+    @media (max-width:650px) {
+      nav, .columnas { flex-direction:column; text-align:center; gap:12px; }
+      figure, footer div { width:100%; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#equipo">Quiénes somos</a>
+    <a href="agora.html#obras">Obras</a>
+    <a href="agora.html#contacto">Contacto</a>
+  </nav>
+  <header id="inicio">
+    <div><h1>Ágora</h1><h2>Estudio de Arquitectura</h2></div>
+  </header>
+  <section id="equipo">
+    <h2 class="titulo">Quiénes somos</h2>
+    <div class="columnas">
+      <article>
+        <h3>Un equipo multidisciplinar y profesional</h3>
+        <p>En Ágora trabajamos arquitectos, interioristas y técnicos de obra. Nuestro estudio diseña viviendas y rehabilita edificios desde Alcázar de San Juan.</p>
+        <p>Antes de dibujar el primer plano visitamos la parcela. Estudiamos por dónde entra la luz y cómo se relacionan las estancias con la calle y el jardín.</p>
+      </article>
+      <div><img src="images/equipo.jpg" alt="Equipo trabajando alrededor de una mesa"></div>
+    </div>
+  </section>
+  <a class="volver" href="index.html">← Volver al índice</a>
+</body>
+</html>

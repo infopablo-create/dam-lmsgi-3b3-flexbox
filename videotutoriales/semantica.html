@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HTML semántico | UT03</title>
+  
+  <style>
+    * { box-sizing:border-box; margin:0; }
+    body { font:16px/1.5 Arial,sans-serif; }
+    .volver { display:block; padding:14px; background:#142c39; color:white; text-align:center; }
+    header, footer, section, article, aside { padding:26px; }
+    header { background:lightblue; }
+    nav, footer { background:#273b58; color:white; }
+    li { display:inline-block; }
+    a { display:block; padding:12px; color:white; }
+    main { display:flex; flex-wrap:wrap; }
+    section { flex:3 1 400px; background:lightyellow; }
+    article { background:white; margin-top:16px; }
+    aside { flex:1 1 210px; background:lightgreen; }
+  </style>
+</head>
+<body>
+  <header id="inicio"><h1>La despensa manchega</h1></header>
+  <nav><ul><li><a href="#inicio">Inicio</a></li><li><a href="#productos">Productos</a></li><li><a href="#contacto">Contacto</a></li></ul></nav>
+  <main>
+    <section id="productos">
+      <h2>Productos de la tierra</h2>
+      <article><h3>Queso manchego</h3><p>En la quesería nos enseñan a distinguir la corteza de cada pieza.</p></article>
+      <article><h3>Azafrán</h3><p>Visitamos los campos al amanecer para ver cómo se recoge la flor.</p></article>
+    </section>
+    <aside><h2>Agenda</h2><p>Mercado de productores en la plaza, todos los sábados.</p></aside>
+  </main>
+  <footer id="contacto">Redacción · Alcázar de San Juan</footer>
+  <a class="volver" href="index.html">← Volver al índice</a>
+</body>
+</html>

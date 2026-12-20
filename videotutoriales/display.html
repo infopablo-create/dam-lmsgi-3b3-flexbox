@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Display y menús | UT03</title>
+  
+  <style>
+    * { box-sizing:border-box; margin:0; }
+    body { font:16px/1.5 Arial,sans-serif; }
+    .volver { display:block; padding:14px; background:#142c39; color:white; text-align:center; }
+    header, main, footer { padding:30px; background:antiquewhite; }
+    nav { background:gold; }
+    ul { padding:0; }
+    li, span { display:inline-block; }
+    li a, .bloque { display:block; padding:15px; }
+    li a:hover { background:brown; color:white; }
+    p a { display:inline; }
+    span { padding:25px; margin:12px 8px 0 0; background:white; }
+    #ocultar:checked ~ div { display:none; }
+  </style>
+</head>
+<body>
+  <header id="inicio"><h1>Distribuciones Pérez S. L.</h1></header>
+  <nav><ul><li><a href="#inicio">Inicio</a></li><li><a href="#productos">Productos</a></li><li><a href="#contacto">Contacto</a></li></ul></nav>
+  <main>
+    <h2 id="productos">Productos</h2>
+    <p>Este <a href="#contacto">enlace en línea</a> forma parte de la frase. El siguiente ocupa una línea propia.</p>
+    <a class="bloque" href="#contacto">Consultar la disponibilidad</a>
+    <input type="checkbox" id="ocultar"><label for="ocultar"> Ocultar productos con display: none</label>
+    <div><span>Cereales</span><span>Legumbres</span><span>Conservas</span></div>
+  </main>
+  <footer id="contacto">Atención al cliente · Lunes a viernes de 9 a 14 h</footer>
+  <a class="volver" href="index.html">← Volver al índice</a>
+</body>
+</html>

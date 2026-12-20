@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Modelo de cajas | UT03</title>
+  
+  <style>
+    * { box-sizing:border-box; margin:0; }
+    body { font:16px/1.5 Arial,sans-serif; }
+    .volver { display:block; padding:14px; background:#142c39; color:white; text-align:center; }
+    h1, #modo { margin:20px; }
+    main { overflow:auto; }
+    main div { width:500px; height:400px; margin:20px; box-sizing:content-box; }
+    #modo:checked ~ main div { box-sizing:border-box; }
+    #caja1 { background:lightgreen; border:25px solid red; padding:25px; }
+    #caja2 { background:lightblue; border:5px solid blue; padding:10px; }
+  </style>
+</head>
+<body>
+  <h1>Modelo de cajas</h1>
+  <input id="modo" type="checkbox" checked>
+  <label for="modo">Incluir el borde y el relleno en el tamaño (border-box)</label>
+  <main>
+    <div id="caja1"><h2>Caja 1</h2>25 píxeles de borde y 25 de relleno. Con content-box el ancho total pasa de 500 a 600 píxeles.</div>
+    <div id="caja2"><h2>Caja 2</h2>5 píxeles de borde y 10 de relleno. Con content-box esta caja mide 530 píxeles de ancho.</div>
+  </main>
+  <a class="volver" href="index.html">← Volver al índice</a>
+</body>
+</html>

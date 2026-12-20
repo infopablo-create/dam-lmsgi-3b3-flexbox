@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Posición fija y adherente | UT03</title>
+  
+  <style>
+    * { box-sizing:border-box; margin:0; }
+    body { font:16px/1.5 Arial,sans-serif; }
+    .volver { display:block; padding:14px; background:#142c39; color:white; text-align:center; }
+    #fijar { margin:16px; }
+    header { position:sticky; top:0; padding:16px; background:antiquewhite; border-bottom:10px solid brown; font-weight:bold; }
+    #fijar:checked ~ header { position:fixed; left:0; width:100%; top:48px; }
+    #fijar:checked ~ main { padding-top:86px; }
+    main { margin:20px; }
+    section { padding:30px 0; min-height:45vh; border-bottom:1px solid grey; }
+  </style>
+</head>
+<body>
+  <input type="checkbox" id="fijar"><label for="fijar"> Cambiar de sticky a fixed</label>
+  <header>Distribuciones Pérez S. L.</header>
+  <main>
+    <h1>Quiénes somos</h1>
+    <p>Desplázate hacia abajo para comprobar cómo se comporta la cabecera. Vuelve arriba y cambia el modo para comparar.</p>
+    <section><h2>Pedidos</h2><p>Recibimos los pedidos de los comercios de la comarca cada mañana.</p></section>
+    <section><h2>Preparación</h2><p>En el almacén, cada lote se agrupa según la ruta de reparto.</p></section>
+    <section><h2>Transporte</h2><p>Nuestro equipo comprueba las cantidades antes de cargar las furgonetas.</p></section>
+    <section><h2>Entrega</h2><p>Cada comercio recibe su albarán al finalizar la entrega.</p></section>
+  </main>
+  <a class="volver" href="index.html">← Volver al índice</a>
+</body>
+</html>
